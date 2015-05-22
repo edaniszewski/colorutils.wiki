@@ -1,10 +1,11 @@
-# Overview
+1. # Overview
 
 This page provides comparisons of the `colorutils` output for a set of color conversions as they compare to other conversion results.
 
 #### Table Of Contents
-[1. RGB -> HSV](https://github.com/edaniszewski/colorutils/wiki/Comparing-Conversion-Algorithms#rgb---hsv)
-[2. HSV -> RGB](https://github.com/edaniszewski/colorutils/wiki/Comparing-Conversion-Algorithms#hsv---rgb)
+
+1. [RGB -> HSV](https://github.com/edaniszewski/colorutils/wiki/Comparing-Conversion-Algorithms#rgb---hsv)
+2. [HSV -> RGB](https://github.com/edaniszewski/colorutils/wiki/Comparing-Conversion-Algorithms#hsv---rgb)
 
 ## RGB -> HSV
 What is being compared:
