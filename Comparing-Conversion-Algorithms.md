@@ -1,4 +1,4 @@
-1. # Overview
+# Overview
 
 This page provides comparisons of the `colorutils` output for a set of color conversions as they compare to other conversion results.
 
